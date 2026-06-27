@@ -1,5 +1,4 @@
 .env
-logistics.db
 **/__pycache__/
 *.pyo
 *.pyd
